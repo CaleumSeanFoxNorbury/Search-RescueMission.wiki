@@ -1,4 +1,4 @@
-#include <Zumo32U4.h>
+#include<Zumo32U4.h>
 
 //setting instances 
 Zumo32U4Motors motors;
@@ -21,11 +21,22 @@ void loop() {
   if (Serial1.available() > 0) {
     incomingByte = Serial1.read();
   //-----------------------------------------MOVE COMMANDS-------------------------------------------
-  //MOVE FORWARD
-  if(incomingByte = 1){
+  if(incomingByte = '71'){
     motors.setSpeeds(100, 100);
   }
-  //STOP
+  //not working------------
+  else if(incomingByte = '83'){
+    motors.setSpeeds(0, 0);
+  }
+  else if(incomingByte = '66'){
+    motors.setSpeeds(-100, -100);
+  }
+  //------------------------
+  }
+}
+
+/*
+ //STOP
   if(incomingByte = 2){
     motors.setSpeeds(0, 0);
   }
@@ -33,18 +44,4 @@ void loop() {
   if(incomingByte = 3){
     motors.setSpeeds(-100, -100);
   }
-  //MOVE SIDEWAYS
-  if(incomingByte = 4){
-    motors.setSpeeds(100,0);
-    delay(500);
-    motors.setSpeeds(0, 0);
-  }
-  
-  //-------------------------------------------------------------------------------------------------
-  }
-}
-
-//GET ANGLE
-int32_t getAngle(){
-  return (((int32_t)turnAngle >>16) * 360) >> 16;
-}
+ */
