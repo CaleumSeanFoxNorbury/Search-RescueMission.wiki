@@ -4,5 +4,6 @@ Here i will sample and keep sources i will need and be using throughout the proj
 
 **Useful Material**
 
-Keyboard Key Code's Website(07/11/19)
-https://keycode.info/
+Keyboard Key Code's Website(07/11/19) - https://keycode.info/
+
+Turn sensor help and angle measurements/functionality - https://www.youtube.com/watch?v=XOp22Xx7ZnU
