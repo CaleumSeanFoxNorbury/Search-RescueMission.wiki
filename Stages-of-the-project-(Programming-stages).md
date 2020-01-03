@@ -14,7 +14,7 @@ Onced selected the motors can be ran by using the following commands:
 
 **Note**: the top speeds the motors are able to go is 400. A regular speed that will be sued most often within the code will be 100. 
 
-``
+```
 Example -
 (delcared instance name).setSpeeds(LeftMotorSpeed, RightMotorSpeed);
 
@@ -25,7 +25,7 @@ motors.setSpeeds(0, 0);    // stop
 motos,setSpeeds(100, 0);   //zumo will turn to the right
 
 motors.setSpeeds(0, 100);  //zumo will turn to the left
-``
+```
 
 **Delay's**
 
@@ -87,6 +87,40 @@ Update sensor:
 
 [measurements and guideance was accquired from the following source and also mentioned within the referance wikis - https://www.youtube.com/watch?v=XOp22Xx7ZnU]
 
+### Line Sensor (light reflect sensor)
+
+The line sensor is used for detecting boards, lines and colour beneath the zumo and is attached with three refelectance sensors on the bottom front of the zumo. The zumo has three sensors and the instances implements they as an array [0], [1], [2] which are instaces of the left, middle and right sensors.
+
+**Important notice**: The relectance sensors work and measure through light and so some environements and materials for testing might be ostructed due to the lighting or refelectance. 
+
+To use the reflectance sesnors, firstly its required to declare an instance of the sensors like the example shown below:
+
+`Zumo32U4LineSensors lineSensors`
+
+After declaring the sensors, the values will need to be stored somewhere due to the three readings that the zumo will gather. The code within this project will use an array due to its a simple way but a vector or other storage compnents can be used. An integer will need to be declared with the value of 3 to identify each sensors reading along with the lights threshold[will be recorded in microseconds].
+
+```
+#define QTR_THRESHOLD     1000  // microseconds
+#define NUM_SENSORS 3
+unsigned int lineSensorValues[NUM_SENSORS];
+```
+
+And the setup configuration within the setup function:
+
+`lineSensors.initThreeSensors()`
+
+Next, the sensors can be used like the following examples to detect a simple board or terain difference:
+
+First[left] sensor detects black line on white background - `lineSensorValues[0] > QTR_THRESHOLD`
+
+First[left] sensor detects white line - `lineSensorValues[0] < QTR_THRESHOLD`
+
+Second[right] sensor detects black line on white background - `lineSensorValues[2] > QTR_THRESHOLD`
+
+Third[middle] sensor detects black line on white background - `lineSensorValues[1] > QTR_THRESHOLD`
+
 ### Proximity Sensor 
 
-### Line Sensor (light reflect sensor)
+The proxomity sensor will be used to detect objects around the zumo, as the main senario thats determind the zumos course is to find possible people within an certain space the prozimity sensor will be used to read in objects found around the zumo.
+
+//TODO::FINISH PROX SENSOR DOCUMENTATION
