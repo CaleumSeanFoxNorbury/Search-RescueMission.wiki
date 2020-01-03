@@ -85,7 +85,8 @@ Update sensor:
   turnAngle += (int64_t)d * 14680064 / 17578125;
 ```
 
-[measurements and guideance was accquired from the following source and also mentioned within the referance wikis - https://www.youtube.com/watch?v=XOp22Xx7ZnU]
+(Measurements and guideance was accquired from the following source and also mentioned within the referance wikis - [Available Here(2019)](https://www.youtube.com/watch?v=nL34zDTPkcs))
+
 
 ### Line Sensor (light reflect sensor)
 
