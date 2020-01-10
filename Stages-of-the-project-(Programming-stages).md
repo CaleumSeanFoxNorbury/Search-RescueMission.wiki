@@ -124,4 +124,6 @@ Third[middle] sensor detects black line on white background - `lineSensorValues[
 
 The proxomity sensor will be used to detect objects around the zumo, as the main senario thats determind the zumos course is to find possible people within an certain space the prozimity sensor will be used to read in objects found around the zumo.
 
-//TODO::FINISH PROX SENSOR DOCUMENTATION
+To explain how the the proximity sensor works, firstly its the zumo comes equipted with 3 proximity sensors(Left, middle left, middle right, right sensors), these sensors will give the zumo a reading of if the sensors has picked up an objects position and how close the object is to the Zumo.
+
+**Example reading with explaination**
