@@ -1,3 +1,3 @@
 Notes about running the deliverable:
 
-Due to an issue
+Due to the issue #27
