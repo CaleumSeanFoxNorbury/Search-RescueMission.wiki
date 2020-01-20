@@ -1,1 +1,0 @@
-Within this wiki it will show an understand of the proximity sensor readings and what they mean within the course functionality for this project.
