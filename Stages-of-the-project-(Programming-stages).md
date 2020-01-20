@@ -127,3 +127,5 @@ The proxomity sensor will be used to detect objects around the zumo, as the main
 To explain how the the proximity sensor works, firstly its the zumo comes equipted with 3 proximity sensors(Left, middle left, middle right, right sensors), these sensors will give the zumo a reading of if the sensors has picked up an objects position and how close the object is to the Zumo.
 
 **Example reading with explaination**
+
+For example code for the proximity emitters please see the proximity demo wiki located within this project repository.
