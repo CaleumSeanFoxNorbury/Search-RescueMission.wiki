@@ -6,11 +6,11 @@ Within the Wikis created here, they will explain and tutor on all the materials 
 
 1 - Project Details 
 
-2
+2 - Setting up Xbee shield
 
-3
+3 - Running the deliverable 
 
-4
+4 - 
 
 5
 
