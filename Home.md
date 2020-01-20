@@ -4,16 +4,16 @@ Within the Wikis created here, they will explain and tutor on all the materials 
 
 ### Project content index
 
-1 - Project Details 
+**Project Details**  --------------------------------------------------------------------------------------------------  1
 
-2 - Setting up Xbee shield
+**Setting up Xbee shield**  -------------------------------------------------------------------------------------------  2
 
-3 - Running the deliverable 
+**Running the deliverable** -------------------------------------------------------------------------------------------  3
 
-4 - 
+**Stages of the project** ---------------------------------------------------------------------------------------------  4
 
-5
+**Serial port readings**  ---------------------------------------------------------------------------------------------  5
 
-6
+**Proximity emitter demo and readings**  ------------------------------------------------------------------------------  6
 
-7 - Project references and useful|similar material 
+**Project references and useful|similar material** --------------------------------------------------------------------  7
