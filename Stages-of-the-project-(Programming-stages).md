@@ -128,4 +128,5 @@ To explain how the the proximity sensor works, firstly its the zumo comes equipt
 
 **Example reading with explaination**
 
-For example code for the proximity emitters please see the proximity demo wiki located within this project repository.
+For example code for the proximity emitters please see the proximity demo wiki located within this project repository - 
+[Access the proximity demo here](https://github.com/CaleumSeanFoxNorbury/Search-RescueMission/wiki/Proximity-emitter-demo)
